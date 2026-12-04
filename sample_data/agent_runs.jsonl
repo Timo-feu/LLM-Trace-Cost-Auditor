@@ -1,0 +1,16 @@
+{"trace_id":"tr-001","model":"gemma-4-e2b","task_type":"rag_qa","prompt_tokens":420,"completion_tokens":38,"latency_ms":310,"status":"ok","score":0.85}
+{"trace_id":"tr-002","model":"gemma-4-e2b","task_type":"rag_qa","prompt_tokens":510,"completion_tokens":44,"latency_ms":345,"status":"ok","score":0.90}
+{"trace_id":"tr-003","model":"gemma-4-e2b","task_type":"rag_qa","prompt_tokens":1850,"completion_tokens":62,"latency_ms":780,"status":"ok","score":0.72}
+{"trace_id":"tr-004","model":"gemma-4-e2b","task_type":"rag_qa","prompt_tokens":1920,"completion_tokens":95,"latency_ms":890,"status":"ok","score":0.35}
+{"trace_id":"tr-005","model":"gpt-4o-mini","task_type":"rag_qa","prompt_tokens":430,"completion_tokens":40,"latency_ms":620,"status":"ok","score":0.92}
+{"trace_id":"tr-006","model":"gpt-4o-mini","task_type":"rag_qa","prompt_tokens":1880,"completion_tokens":55,"latency_ms":910,"status":"ok","score":0.88}
+{"trace_id":"tr-007","model":"gpt-4o-mini","task_type":"summarization","prompt_tokens":2400,"completion_tokens":310,"latency_ms":1420,"status":"ok","score":0.84}
+{"trace_id":"tr-008","model":"gpt-4o-mini","task_type":"summarization","prompt_tokens":3300,"completion_tokens":450,"latency_ms":2750,"status":"ok","score":0.79}
+{"trace_id":"tr-009","model":"gpt-4o","task_type":"code_review","prompt_tokens":1600,"completion_tokens":420,"latency_ms":1890,"status":"ok","score":0.96}
+{"trace_id":"tr-010","model":"gpt-4o","task_type":"code_review","prompt_tokens":2100,"completion_tokens":510,"latency_ms":2150,"status":"ok","score":0.94}
+{"trace_id":"tr-011","model":"gpt-4o","task_type":"code_review","prompt_tokens":2950,"completion_tokens":720,"latency_ms":3420,"status":"timeout","score":0.00}
+{"trace_id":"tr-012","model":"claude-3-5-sonnet","task_type":"code_review","prompt_tokens":1650,"completion_tokens":390,"latency_ms":1720,"status":"ok","score":0.97}
+{"trace_id":"tr-013","model":"claude-3-5-sonnet","task_type":"rag_qa","prompt_tokens":1900,"completion_tokens":48,"latency_ms":1120,"status":"ok","score":0.93}
+{"trace_id":"tr-014","model":"qwen2.5-7b","task_type":"summarization","prompt_tokens":2200,"completion_tokens":280,"latency_ms":950,"status":"ok","score":0.81}
+{"trace_id":"tr-015","model":"qwen2.5-7b","task_type":"rag_qa","prompt_tokens":640,"completion_tokens":52,"latency_ms":490,"status":"ok","score":0.86}
+{"trace_id":"tr-016","model":"qwen2.5-7b","task_type":"code_review","prompt_tokens":1780,"completion_tokens":340,"latency_ms":1280,"status":"rate_limit","score":0.00}

@@ -1,0 +1,52 @@
+name: 02 - Project CI (Audit Report & Artifact)
+
+on:
+  push:
+    branches: ["main", "master"]
+    paths:
+      - "sample_data/**"
+      - "src/**"
+      - ".github/workflows/02-project.yml"
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      latency_threshold:
+        description: "Порог аномальной задержки (мс)"
+        required: false
+        default: "2500"
+
+jobs:
+  run-trace-audit:
+    name: Generate LLM Trace & Cost Audit Report
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install package
+        run: pip install --no-deps -e .
+
+      - name: Run trace-audit on dataset
+        run: |
+          THRESHOLD="${{ github.event.inputs.latency_threshold || '2500' }}"
+          python -m trace_audit.cli \
+            --input sample_data/agent_runs.jsonl \
+            --out-dir build/audit_report \
+            --latency-threshold "$THRESHOLD"
+
+      - name: Publish Markdown Report to Job Summary
+        run: cat build/audit_report/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Audit Dashboard & Reports as Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: llm-trace-audit-report
+          path: build/audit_report/
+          retention-days: 30
