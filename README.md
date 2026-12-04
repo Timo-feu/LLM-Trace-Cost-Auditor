@@ -10,6 +10,7 @@ CLI-утилита на Python для автоматического аудит�
 - `tests/test_analyzer.py` — набор модульных и end-to-end тестов.
 - `sample_data/agent_runs.jsonl` — демонстрационный набор логов по 5 моделям (`gemma-4-e2b`, `gpt-4o-mini`, `gpt-4o`, `claude-3-5-sonnet`, `qwen2.5-7b`).
 
+
 ## Локальный запуск
 
 ```bash
