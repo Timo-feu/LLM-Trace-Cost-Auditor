@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/trace_audit/__init__.py
+src/trace_audit/analyzer.py
+src/trace_audit/cli.py
+src/trace_audit/reporter.py
+src/trace_audit.egg-info/PKG-INFO
+src/trace_audit.egg-info/SOURCES.txt
+src/trace_audit.egg-info/dependency_links.txt
+src/trace_audit.egg-info/requires.txt
+src/trace_audit.egg-info/top_level.txt
+tests/test_analyzer.py
+tests/test_project_demo.py
+tests/test_starter.py

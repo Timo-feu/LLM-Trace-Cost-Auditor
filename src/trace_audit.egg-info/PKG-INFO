@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: trace-audit
+Version: 0.1.0
+Summary: CLI-аудитор JSONL-логов, стоимости и аномалий LLM
+Requires-Python: >=3.11
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.6.0; extra == "dev"
+Requires-Dist: mypy>=1.11.0; extra == "dev"
