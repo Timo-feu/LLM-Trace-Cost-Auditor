@@ -10,8 +10,8 @@
 
 ## Quality CI — проверка качества
 
-- **Ссылка на workflow:** https://github.com
-- **Ссылка на успешный запуск на актуальном коммите:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/runs/47339944528
+- **Ссылка на workflow:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/workflows/%2001-quality.yml
+- **Ссылка на успешный запуск на актуальном коммите:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/runs/47527598108
 - **Что проверяется и почему это важно для проекта (не менее двух проверок):**
   1. Статический анализ и стиль кода (`ruff check src tests`) — предотвращает синтаксические ошибки, неиспользуемые импорты и нарушения стандартов оформления.
   2. Строгая статическая проверка типов (`mypy --strict src tests`) — гарантирует корректность типов при расчётах стоимости, квантилей и обработке опциональных оценок качества (`score: float | None`).
@@ -24,8 +24,8 @@
 - **Ссылка на workflow:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/workflows/02-project.yml
 - **Как он запускается и что использует на входе:** Запускается автоматически при изменениях в `sample_data/**`, `src/**` или самом workflow, по расписанию (понедельник 06:00 UTC), а также вручную через `workflow_dispatch` (с настраиваемым параметром порога задержки `latency_threshold`). На входе использует JSONL-лог `sample_data/agent_runs.jsonl` (16 записей по 5 моделям).
 - **Какая полезная работа выполняется:** Запускает CLI-утилиту `trace-audit`, агрегирует статистику стоимости и задержек по моделям, находит 9 аномалий в прогонах, публикует готовый Markdown-отчёт в `GITHUB_STEP_SUMMARY` и собирает артефакт `llm-trace-audit-report` (`index.html`, `report.md`, `summary.json`).
-- **Ссылка на успешный запуск:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/runs/47340059738
-- **Ссылка на артефакт, сайт, отчёт или другой результат:** Раздел **Artifacts** (`llm-trace-audit-report`, 4.83 KB) внизу страницы успешного запуска: https://github.com
+- **Ссылка на успешный запуск:** https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/runs/47527598133
+- **Ссылка на артефакт, сайт, отчёт или другой результат:** Раздел **Artifacts** (`llm-trace-audit-report`, 4.83 KB) внизу страницы успешного запуска: https://github.com/Timo-feu/LLM-Trace-Cost-Auditor/actions/runs/47527598133/artifacts/15935249546
 - **Где увидеть результат, созданный CI, а не просто лог:** На вкладке Summary запуска `02 - Project CI` отображается полная Markdown-таблица метрик и аномалий, а в блоке Artifacts доступен для скачивания архив `llm-trace-audit-report` с интерактивным HTML-дашбордом `index.html`.
 
 ## Декларация моделей ИИ
